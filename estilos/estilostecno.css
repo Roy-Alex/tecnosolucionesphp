@@ -1,0 +1,182 @@
+/* ================================================= */
+/* 📂 Archivo: estilos/estilostecno.css             */
+/* Versión Actualizada con Botón Centrado            */
+/* ================================================= */
+
+/* Estilos Generales y Reset Básico */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6; /* Fondo muy claro */
+    color: #333; /* Texto principal oscuro */
+    line-height: 1.6;
+}
+
+div {
+    max-width: 1200px; /* Ancho máximo para el contenido */
+    margin: 0 auto; /* Centrar el contenedor principal */
+    background-color: #fff; /* Fondo blanco para el contenido */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05); /* Sombra suave */
+}
+
+/* Encabezado (Header) */
+header {
+    background-color: #007bff; /* Color primario: Azul */
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    /* CAMBIO: Usamos 'center' para que el botón no se pegue a la derecha */
+    justify-content: center; 
+    align-items: center;
+}
+
+/* Navegación (Nav) */
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 20px;
+    border: 2px solid white;
+    border-radius: 5px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover {
+    background-color: white;
+    color: #007bff;
+}
+
+/* Contenido Principal (Main) */
+main {
+    padding: 20px;
+}
+
+h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+main p {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+/* Separador (HR) */
+hr {
+    border: none;
+    height: 1px;
+    background-color: #ddd;
+    margin: 40px 0;
+}
+
+/* Secciones */
+section {
+    padding: 20px 0;
+}
+
+h2 {
+    color: #007bff;
+    border-bottom: 2px solid #007bff;
+    padding-bottom: 5px;
+    margin-bottom: 25px;
+    font-size: 1.8em;
+    text-align: center;
+}
+
+/* Sección de Ubicación */
+#ubicacion {
+    text-align: center;
+}
+
+#ubicacion iframe {
+    max-width: 100%;
+    height: 400px; /* Altura predeterminada del mapa */
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+#ubicacion p {
+    margin-top: 15px;
+    font-style: italic;
+    color: #555;
+}
+
+/* Sección de Contacto */
+#contacto ul {
+    list-style: none; /* Eliminar viñetas predeterminadas */
+    padding: 0;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#contacto li {
+    background-color: #e9f5ff; /* Fondo suave para cada elemento */
+    border-left: 5px solid #007bff;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 4px;
+}
+
+#contacto strong {
+    color: #007bff;
+    display: inline-block;
+    min-width: 80px; /* Asegura alineación si es necesario */
+}
+
+/* Pie de Página (Footer) */
+footer {
+    background-color: #333; /* Color oscuro */
+    color: white;
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.9em;
+    margin-top: 20px;
+}
+
+/* ================================================= */
+/* 📱 Media Queries para Responsividad               */
+/* ================================================= */
+
+@media (max-width: 768px) {
+    /* Ajustes para tabletas y dispositivos medianos */
+    div {
+        margin: 0 10px; /* Un poco de margen en dispositivos más pequeños */
+    }
+
+    header {
+        padding: 10px 15px;
+        /* Se mantiene 'justify-content: center' de la versión de escritorio, no se necesita cambiar aquí */
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.8em;
+    }
+
+    h2 {
+        font-size: 1.5em;
+    }
+
+    #ubicacion iframe {
+        height: 300px; /* Reducir la altura del mapa en móvil */
+    }
+}
+
+@media (max-width: 480px) {
+    /* Ajustes para teléfonos móviles */
+    nav a {
+        display: block; /* El enlace ocupa todo el ancho */
+        text-align: center;
+        margin-top: 5px;
+    }
+    
+    #contacto li {
+        font-size: 0.9em;
+    }
+}

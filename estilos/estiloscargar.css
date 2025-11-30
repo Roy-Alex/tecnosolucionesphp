@@ -1,0 +1,133 @@
+/* ================================================= */
+/* ESTILOS PARA TABLAS DE DATOS Y ACCIONES           */
+/* ================================================= */
+
+body > div {
+    max-width: 1300px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+    border-radius: 8px;
+}
+
+body > div h1 {
+    color: #007bff;
+    font-size: 2em;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+hr {
+    display: none;
+}
+
+/* Modificación para hacerlo más compacto */
+.create-new-button {
+    display: inline-block;
+    background-color: #28a745;
+    color: white;
+    text-decoration: none;
+    padding: 6px 10px; /* Tamaño reducido */
+    border-radius: 4px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    transition: background-color 0.3s;
+    font-size: 0.9em; /* Tamaño de fuente ajustado */
+}
+
+.create-new-button:hover {
+    background-color: #218838;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 0.9em;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    background-color: #fff;
+}
+
+table thead tr {
+    background-color: #007bff;
+    color: white;
+    text-align: left;
+}
+
+table th {
+    padding: 12px 15px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #ddd;
+    vertical-align: middle;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table tbody tr:hover {
+    background-color: #e9ecef;
+}
+
+table td a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 3px;
+    display: inline-block;
+    white-space: nowrap;
+}
+
+table td a[href*="modificar"] {
+    background-color: #17a2b8;
+    color: white;
+}
+
+table td a[href*="modificar"]:hover {
+    background-color: #138496;
+}
+
+table td a[href*="borrar"] {
+    background-color: #dc3545;
+    color: white;
+}
+
+table td a[href*="borrar"]:hover {
+    background-color: #c82333;
+}
+
+@media (max-width: 768px) {
+    body > div {
+        padding: 10px;
+        margin: 10px auto;
+    }
+    
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+    
+    table thead {
+        display: block;
+    }
+    
+    table tbody {
+        display: block;
+    }
+
+    table tr {
+        display: inline-table;
+    }
+    
+    table th, table td {
+        padding: 8px 10px;
+    }
+}

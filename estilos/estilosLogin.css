@@ -1,0 +1,74 @@
+/* ================================================= */
+/* 🔑 ESTILOS ESPECÍFICOS PARA EL FORMULARIO DE LOGIN */
+/* ================================================= */
+
+/* Estilos para el contenedor del formulario */
+.login-container {
+    max-width: 400px;
+    margin: 50px auto; /* Centra el contenedor del formulario vertical y horizontalmente */
+    padding: 30px;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.login-container h1 {
+    color: #007bff;
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.6em;
+}
+
+/* Estilos para las etiquetas */
+.login-container label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555;
+}
+
+/* Estilos para los campos de entrada (input) */
+.login-container input[type="email"],
+.login-container input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Incluye padding y border en el ancho total */
+    transition: border-color 0.3s;
+}
+
+.login-container input[type="email"]:focus,
+.login-container input[type="password"]:focus {
+    border-color: #007bff;
+    outline: none; /* Quitar el contorno predeterminado del navegador */
+}
+
+/* Estilos para el botón de enviar */
+.login-container button[type="Submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; /* Color verde para acción positiva */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-container button[type="Submit"]:hover {
+    background-color: #218838;
+}
+
+/* Estilos para el mensaje de error de PHP (ya existe en el HTML) */
+.login-container p[style*="color: red"] {
+    text-align: center;
+    margin-bottom: 20px;
+    /* Los estilos de borde y padding ya están en el HTML inline, pero se podría mejorar aquí */
+    /* border: 1px solid red; */
+    /* padding: 10px; */
+    background-color: #ffeaea;
+}

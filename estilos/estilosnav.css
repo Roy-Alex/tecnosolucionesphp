@@ -1,0 +1,120 @@
+/* ================================================= */
+/* 🧭 ESTILOS ESPECÍFICOS PARA LA NAVEGACIÓN INTERNA */
+/* (Usada en header con la clase .internal-nav)      */
+/* ================================================= */
+
+header.internal-nav {
+    background-color: #343a40;
+    padding: 10px 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: block;
+}
+
+header.internal-nav nav {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header.internal-nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 5px;
+}
+
+header.internal-nav li {
+    padding: 5px 0;
+    white-space: nowrap;
+    color: #f8f9fa;
+}
+
+header.internal-nav ul > li:nth-child(odd):nth-child(n+2) {
+    color: #6c757d;
+    font-size: 0.9em;
+}
+
+header.internal-nav a {
+    color: #8ab4f8;
+    text-decoration: none;
+    padding: 5px 8px;
+    border-radius: 3px;
+    transition: background-color 0.2s;
+}
+
+header.internal-nav a:hover {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #fff;
+}
+
+header.internal-nav strong {
+    font-weight: bold;
+    color: #fff;
+}
+
+header.internal-nav li:first-child {
+    font-size: 0.95em;
+    padding-right: 15px;
+    border-right: 1px solid #6c757d;
+    margin-right: 10px;
+}
+
+header.internal-nav li:last-child a {
+    background-color: #dc3545;
+    color: white;
+    font-weight: bold;
+    padding: 6px 10px;
+}
+
+header.internal-nav li:last-child a:hover {
+    background-color: #c82333;
+}
+
+header.internal-nav hr {
+    display: none;
+}
+
+/* --- Media Queries (Responsividad) --- */
+
+@media (max-width: 768px) {
+    header.internal-nav ul {
+        justify-content: center;
+    }
+
+    header.internal-nav li:first-child {
+        margin-bottom: 5px; 
+    }
+}
+
+@media (max-width: 600px) {
+    header.internal-nav ul {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+    
+    header.internal-nav li {
+        width: 100%;
+        text-align: center;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        padding: 8px 0;
+    }
+
+    header.internal-nav ul > li:nth-child(odd):nth-child(n+2) {
+        display: none; 
+    }
+
+    header.internal-nav a {
+        display: block;
+        padding: 8px 0;
+    }
+    
+    header.internal-nav li:first-child {
+        border-right: none;
+        margin-right: 0;
+        border-bottom: 1px solid #6c757d;
+        padding-bottom: 10px;
+    }
+}
